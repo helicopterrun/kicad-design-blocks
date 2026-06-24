@@ -1,0 +1,5 @@
+{
+"description": "STM32F072 USB-to-I2C touch bridge (from LVDS Driver V1)",
+"keywords": "touch stm32f072 usb i2c bridge",
+"fields": {}
+}

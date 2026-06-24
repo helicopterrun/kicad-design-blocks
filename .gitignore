@@ -1,0 +1,6 @@
+.DS_Store
+.history/
+~*.lck
+*.erc.rpt
+*-backups/
+*.kicad_prl

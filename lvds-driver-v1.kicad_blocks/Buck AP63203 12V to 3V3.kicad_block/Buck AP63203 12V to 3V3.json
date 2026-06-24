@@ -1,0 +1,5 @@
+{
+"description": "AP63203 sync buck 12V->3.3V (from LVDS Driver V1)",
+"keywords": "buck regulator 3v3 ap63203",
+"fields": {}
+}
